@@ -1,0 +1,68 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+}
+
+/* Title */
+h1{
+    color: #d32424;
+}
+
+/* Form container */
+form{
+    background-color: antiquewhite;
+    text-align: center;
+    max-width: 350px;
+    margin: 60px auto;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    padding: 25px;
+}
+
+/* Input box */
+#textBox{
+    width: 60%;
+    border: 2px solid #ccc;
+    font-size: 1.5em;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    text-align: center;
+    padding: 8px;
+}
+
+/* Placeholder styling */
+#textBox::placeholder{
+    font-size: 0.7em;
+    color: gray;
+}
+
+/* Labels */
+label{
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Button */
+button{
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #d32424;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    border: none;
+    color: white;
+}
+
+/* Button hover */
+button:hover{
+    background-color: rgb(255, 0, 0);
+}
+
+/* Result text */
+#result{
+    font-weight: bold;
+    font-size: 1.8em;
+    margin-top: 15px;
+}
